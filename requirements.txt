@@ -1,0 +1,8 @@
+ultralytics==8.4.135
+torch
+torchvision
+numpy
+opencv-python
+pycocotools
+scipy
+matplotlib
